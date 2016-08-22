@@ -150,7 +150,7 @@ $extractor = new ChainExtractor([
 ])
 ```
 
-## RegexExtractor
+# RegexExtractor
 
 Use regular expression to extract content
 
@@ -162,7 +162,7 @@ use Daric\Extractor\RegexExtractor;
 $extractor = new RegexExtractor('/my (.*) pattern/i');
 ```
 
-## CustomExtractor
+# CustomExtractor
 
 Use a closure to extract content.
 
